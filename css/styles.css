@@ -1,67 +1,87 @@
 @import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Merriweather:ital,opsz,wght@0,18..144,300..900;1,18..144,300..900&family=Rubik:ital,wght@0,300..900;1,300..900&display=swap');
-*{
+
+* {
     margin: 0;
     padding: 0;
+    box-sizing: border-box;
 }
 
-body{
+body {
     background-color: #beddf0;
     font-family: "Rubik", sans-serif;
 }
 
-/*Fondos y Titulos*/
-#fondoprincipal{
+/*Fondos*/
+#fondoprincipal {
     background-color: rgb(15, 110, 117);
 }
 
-h1{
+/*Tipografia*/
+h1,
+h2,
+h3,
+h4 {
+    text-align: center;
+    font-weight: bold;
+    margin-top: 24px;
+}
+
+h1 {
     color: rgb(53, 188, 143);
     font-size: 50px;
+    background-color: transparent;
 }
-h2{
+
+h2 {
     color: rgb(21, 21, 161);
     font-size: 35px;
 }
-h3{
+
+h3 {
     color: rgb(68, 129, 173);
     font-size: 25px;
 }
-h4{
+
+h4 {
     color: rgb(0, 0, 0);
-    font-size: 200px;
+    font-size: 20px;
 }
 
-h1, h2, h3, h4 {
-    text-align: center;
-    font-weight: bold;
-    margin-top: 1.5rem;
+p {
+    font-size: 18px;
+    line-height: 1.6;
+    max-width: 800px;
+    margin: 0 auto 16px auto;
 }
 
-ul{
+ul {
     list-style: none;
 }
 
-li>a{
+a {
+    text-decoration: none;
+    color: rgba(11, 71, 67, 0.715);
+}
+
+li>a {
     text-decoration: none;
     color: black;
     font-size: 16px;
 }
 
-a{
-    text-decoration: none;
-    color: rgba(11, 71, 67, 0.715);
-}
-
+/*Header*/
 header {
     display: flex;
-    flex-direction: row; 
     flex-wrap: wrap;
-    justify-content: space-between; 
+    justify-content: center;
+    justify-content: space-between;
     align-items: center;
-    padding: 20px 40px; 
+    padding: 0;
+    padding: 20px 40px;
     background-color: #f5f5f5;
     border-bottom: 2px solid #ccc;
     box-sizing: border-box;
+    flex-direction: row;
 }
 
 header div {
@@ -69,22 +89,27 @@ header div {
     margin-right: 30px;
 }
 
+header .logo {
+    background-color: transparent;
+}
+
 header .logo img {
     display: block;
     max-width: 100%;
     height: auto;
     padding: 0;
-    background-color: transparent;
+    background-color: transparent !important;
+    box-shadow: none !important;
 }
 
 header nav {
-  flex: 1 1 auto;
+    flex: 1 1 auto;
 }
 
 header nav ul {
     display: flex;
     justify-content: space-between;
-    flex-wrap: wrap; 
+    flex-wrap: wrap;
     list-style: none;
     margin: 0;
     padding: 0;
@@ -97,7 +122,7 @@ header nav ul li a {
     text-align: center;
     flex: 1;
     padding: 15px 15px;
-    background-color:rgb(53, 188, 143);
+    background-color: rgb(53, 188, 143);
     margin: 0 5px;
     border-radius: 5px;
     color: #000;
@@ -106,10 +131,17 @@ header nav ul li a {
     box-sizing: border-box;
 }
 
+/*Nav*/
+.navbar {
+    width: 100%;
+}
+
 .navbar-nav {
-    flex: 1;
     display: flex;
-    justify-content: space-between;
+    justify-content: center;
+    /*space-between;*/
+    gap: 10px;
+    flex: 1;
 }
 
 .navbar-nav .nav-link {
@@ -118,19 +150,15 @@ header nav ul li a {
     border-radius: 6px;
     color: #000;
     font-weight: bold;
-    background-color: transparent;
-    transition: background-color 0.3s, color 0.3s;
     text-align: center;
+    background-color: transparent;
+    transition: 0.3s;
 }
 
 .navbar-nav .nav-link:hover {
-    background-color: rgb(53, 188, 143);
     color: #fff;
-}
-
-nav ul li a:hover {
-    background-color: rgb(15, 110, 117);
-    line-height: 1.5;
+    background-color: rgba(49, 165, 173, 0.1);
+    /*#35BC8F;*/
 }
 
 .navbar-nav .nav-link.active {
@@ -138,18 +166,56 @@ nav ul li a:hover {
     color: rgb(53, 188, 143);
 }
 
-main img {
-    width: 100%;
-    max-width: 600px;
+nav ul li a:hover {
+    background-color: rgb(15, 110, 117);
+    line-height: 1.5;
+}
+
+/*nav ul li a:hover { background-color: rgb(15, 110, 117); line-height: 1.5; } */
+
+/*nav ul li a:hover {
+    background-color: rgb(15, 110, 117);
+    line-height: 1.5;
+}
+*/
+
+/*Main y Contenido*/
+main {
+    margin-bottom: 48px;
+}
+
+main img .img-fluid,
+.destino-img {
+    width: 600px;
     height: auto;
     object-fit: cover;
     display: block;
-    margin: 0 auto;
+    margin: 0 16px auto;
+    border-radius: 10px;
+    font-size: 16px;
 }
 
-/*Index*/
-img.img-fluid {
-    border-bottom: 4px solid #007bff;
+.main .row {
+    margin-bottom: 30px;
+}
+
+.main .row p {
+    margin: 16px 0;
+    font-size: 16px;
+    color: #34495e;
+}
+
+.main .row button .text-center {
+    margin-top: 10px;
+    padding: 10px 20px;
+    font-weight: bold;
+    border-radius: 5px;
+    border: none;
+    color: white;
+}
+
+.main .row button:hover {
+    background-color: #2980b9;
 }
 
 .ratio iframe {
@@ -158,48 +224,14 @@ img.img-fluid {
 }
 
 section {
-    margin-bottom: 3rem;
+    margin-bottom: 48px;
 }
 
 section p {
-    font-size: 1.1rem;
+    font-size: 16px;
     line-height: 1.6;
     max-width: 800px;
     margin: 0 auto;
-}
-
-/*Destinos*/
-.destino-img {
-    width: 100%;  
-    height: 300px;  
-    object-fit: cover; 
-    border-radius: 10px;
-}
-
-/* Paquetes*/
-main img, .img-fluid {
-    max-width: 100%;
-    width: 100%;
-    height: auto;
-    display: block;
-    margin: 0 auto 1rem;
-}
-
-.main .row p {
-    margin: 1rem 0;
-    font-size: 1rem;
-    color: #34495e;
-}
-
-.main .row button {
-    margin-top: 10px;
-    padding: 10px 20px;
-    font-weight: bold;
-    border-radius: 5px;
-}
-
-.main .row {
-    margin-bottom: 30px;
 }
 
 /* Carrusel */
@@ -210,13 +242,13 @@ main img, .img-fluid {
 
 .carousel-caption {
     background-color: rgba(0, 0, 0, 0.5);
-    padding: 1rem;
+    padding: 16px;
     border-radius: 10px;
 }
 
 .carousel-caption h5 {
     font-weight: bold;
-    font-size: 1.2rem;
+    font-size: 19px;
 }
 
 .carousel-caption button {
@@ -226,7 +258,7 @@ main img, .img-fluid {
 .row img {
     max-height: 100%;
     object-fit: contain;
-    margin-bottom: 0.5rem;
+    margin-bottom: 8px;
 }
 
 .row p {
@@ -235,8 +267,8 @@ main img, .img-fluid {
 }
 
 .text-center .btn {
-    padding: 0.5rem 2rem;
-    font-size: 1rem;
+    padding: 8px 32px;
+    font-size: 16px;
     font-weight: bold;
     background-color: #3498db;
     border: none;
@@ -249,10 +281,6 @@ main img, .img-fluid {
     color: white;
 }
 
-main {
-    margin-bottom: 3rem;
-}
-
 /*Footer*/
 .footer-grid {
     display: grid;
@@ -261,105 +289,408 @@ main {
     text-align: center;
     row-gap: 40px;
     gap: 10px;
+    /*16 o 40*/
     padding: 20px;
-    background-color: #333;
-    color: white;
-}
-
-.footer-grid .titulo {
-    grid-column: span 3;
-    font-weight: bold;
-    font-size: 1.3rem;
-    text-decoration: underline;
-    color: rgb(68, 129, 173);
-}
-
-.footer-grid img {
-    width: 40px;
-    height: 40px;
-    object-fit: contain;
-    justify-self: center;
-}
-
-.footer-grid a {
-    color: white;
-    text-decoration: none;
+    /*30px 20px*/
+    background-color: #76a9ac;
+    color: black;
+    /*justify-content: space-around;
+    /*align-items: start;*/
 }
 
 .footer-grid a:hover {
     text-decoration: underline;
 }
 
-/*Responsive*/
-@media (max-width: 768px) {
-  header {
+.footer-titulo-contactos,
+.footer-titulo-redes {
+    grid-column: span 3;
+    font-weight: bold;
+    text-decoration: underline;
+    color: rgb(68, 129, 173);
+    font-size: 24px;
+}
+
+.footer-contactos,
+.footer-redes {
+    display: flex;
     flex-direction: column;
     align-items: center;
-    padding: 10px;
-  }
+    gap: 16px;
+}
 
-  nav ul {
+.footer-contactos .titulos,
+.footer-redes .titulos {
+    font-weight: bold;
+    font-size: 24px;
+    color: rgb(68, 129, 173);
+    /*text-decoration: underline;*/
+}
+
+.footer-iconos {
+    justify-content: center;
+    /*center;*/
+    flex-wrap: wrap;
+    gap: 16px;
+    /*8px;*/
+    font-weight: bold;
+    color: rgb(68, 129, 173);
+    display: flex;
+    align-items: center;
+}
+
+
+.footer-iconos img {
+    width: 40px;
+    height: 40px;
+    object-fit: contain;
+    justify-self: center;
+    margin-bottom: 8px;
+}
+
+.footer-iconos a:hover {
+    color: rgb(66, 66, 66);
+    text-decoration: underline;
+}
+
+.footer-textos p,
+.footer-textos a {
+    font-size: 16px;
+    color: black;
+    margin: 0;
+    text-align: center;
+}
+
+.footer-textos a:hover {
+    color: rgb(66, 66, 66);
+    text-decoration: underline;
+}
+
+/*Ventana Emergente*/
+#popupOverlay {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.5);
+    z-index: 999;
+}
+
+/* Ventana emergente */
+#popupInfo {
+    display: none;
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background-color: #ffffff;
+    padding: 20px 30px;
+    border-radius: 12px;
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0.5);
+    z-index: 1000;
+    max-width: 400px;
+    text-align: center;
+}
+
+#popupInfo #closePopup {
+    margin-top: 15px;
+    display: inline-block;
+}
+
+/*DESTINOS*/
+.destino {
+    display: flex;
     flex-direction: column;
-    width: 100%;
-  }
-
-  nav ul li {
-    flex: none;
-    width: 100%;
-  }
-
-  nav ul li a {
-    margin: 5px 0;
-    width: 100%;
-  }
+    justify-content: flex-start;
+    align-items: center;
+    text-align: center;
+    margin-bottom: 30px;
 }
 
-@media (max-width: 480px) {
-  header .logo img {
-    max-width: 120px;
-  }
-
-  nav ul li a {
-    font-size: 14px;
-    padding: 12px 0;
-  }
-
+.destinos-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    /*grid-template-rows: auto auto auto auto;*/
+    gap: 20px;
+    max-width: 1200px;
+    margin: 0 auto;
+    /*grid-template-areas:
+        "arg-img bras-img"
+        "arg-txt bras-txt"
+        "mex-img eur-img"
+        "mex-txt eur-txt";*/
 }
 
-@media (max-width: 768px) {
-    .footer-grid {
-        grid-template-columns: repeat(2, 1fr);
-    }
+.destino-img {
+    width: 100%;
+    height: auto;
+    border-radius: 10px;
+    object-fit: cover;
 }
 
-@media (max-width: 768px) {
-    .navbar-nav {
+.destino-texto {
+    text-align: justify;
+}
+
+.destino-boton {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.ver-mas {
+    padding: 10px 20px;
+    font-size: 16px;
+    border: none;
+    border-radius: 5px;
+    background-color: #007bff;
+    color: white;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+.ver-mas:hover {
+    background-color: #0056b3;
+}
+
+
+.destino .btn-success {
+    margin-top: 10px;
+}
+
+/*OFERTAS*/
+#popupPagos .col-4 img {
+    max-width: 80px;
+    height: auto;
+    object-fit: contain;
+    display: block;
+    margin: 0 auto;
+}
+
+#popupPagos .col-4 p {
+    margin-top: 5px;
+    font-weight: bold;
+}
+
+#popupPagos .col-4 small {
+    display: block;
+    margin-top: 2px;
+    font-size: 0.8rem;
+}
+
+/*NOSOTROS*/
+.imagen-nosotros {
+    width: 350px;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    margin: auto;
+}
+
+.nosotros-item p {
+    margin-left: 15px;
+    margin-right: 15px;
+}
+
+/*Responsive Escritorio*/
+@media (max-width:1025px) {
+    header {
         flex-direction: column;
-        gap: 10px;
+        align-items: center;
+        padding: 10px;
+    }
+
+    nav ul {
+        flex-direction: column;
         width: 100%;
     }
-    .navbar-nav .nav-link {
+
+    nav ul li {
+        flex: none;
+        width: 100%;
+    }
+
+    nav ul li a {
+        margin: 5px 0;
         width: 100%;
     }
 }
 
-@media (max-width: 768px) {
-    main {
-        padding: 1rem;
-    }
-    p {
-        font-size: 1rem;
-    }
+.footer-grid {
+    grid-template-columns: repeat(6, 1fr);
+    display: grid;
+    grid-template-rows: auto auto auto;
+    gap: 16px;
+    padding: 32px;
+    text-align: center;
+    background-color: #76a9ac;
 }
 
-@media (max-width: 767px) {
-    .order-md-1 { order: 1 !important; }
-    .order-md-2 { order: 2 !important; }
-    .section-flex {
-        display: block;
+.footer-titulo-contactos {
+    grid-column: 1 / span 3;
+}
+
+.footer-titulo-redes {
+    grid-column: 4 / span 3;
+}
+
+.footer-iconos {
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);
+    grid-column: 1 / span 6;
+}
+
+.footer-textos {
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);
+    grid-column: 1 / span 6;
+    justify-content: center;
+    gap: 10px;
+}
+
+.row.text-center {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+    align-items: start;
+}
+
+.row.text-center img {
+    display: block;
+    margin: 0 auto;
+}
+
+.texto.argentina p,
+.texto.brasil p,
+.texto.mexico p,
+.texto.europa p {
+    font-size: 16px;
+    text-align: center;
+}
+
+.destinos {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+/*Responsive Celular*/
+@media (max-width: 578px) {
+    header .logo img {
+        max-width: 120px;
     }
-    .img-section {
+
+    nav ul li a {
+        font-size: 14px;
+        padding: 12px 0;
+    }
+
+    .footer-grid {
+        display: grid;
+        text-align: center;
+        gap: 16px;
+        padding: 16px;
+    }
+
+    .footer-iconos {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .footer-iconos img {
+        width: 35px;
+        height: 35px;
+    }
+
+    .footer-iconos p,
+    .footer-iconos a {
+        font-size: 14px;
+    }
+
+    .footer-titulo-contactos {
+        grid-column: 1 / span 3;
+        text-align: center;
+        /*flex-direction: column;*/
+    }
+
+    .footer-titulo-redes {
+        grid-column: 4 / span 3;
+        text-align: center;
+        /*flex-direction: column;*/
+    }
+
+    .footer-textos p,
+    .footer-textos a {
+        font-size: 11px;
+        overflow-wrap: break-word;
+        word-break: break-word;
+        text-align: center;
+    }
+
+    .row.text-center {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .row.text-center>.col-md-6 {
+        display: flex;
+        flex-direction: column;
+        text-align: center;
+        margin-bottom: 20px;
+    }
+
+    .row.text-center>.col-md-6 .btn-success {
+        align-self: center;
+        margin-top: 10px;
+    }
+
+    .row.text-center img {
         width: 100%;
         height: auto;
     }
+
+    .texto.argentina p,
+    .texto.brasil p,
+    .texto.mexico p,
+    .texto.europa p {
+        font-size: 13px;
+        text-align: center;
+    }
+
+    .destinos-grid {
+        grid-template-columns: 1fr;
+        gap: 15px;
+    }
+
+    .destino-texto p {
+        font-size: 14px;
+    }
+
+    .ver-mas {
+        padding: 8px 16px;
+        font-size: 14px;
+    }
+
+    #popupPagos .col-4 img {
+        max-width: 50px;
+    }
+
+    #popupPagos .col-4 small {
+        font-size: 11px;
+    }
+
+    .imagen-nosotros {
+        width: 250px;
+        height: 180px;
+    }
+
+    .nosotros-item p {
+        margin-left: 0;
+        margin-right: 0;
+    }
+
 }

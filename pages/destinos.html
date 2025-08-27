@@ -1,126 +1,174 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Destinos</title>
-     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet">
     <link rel="stylesheet" href="../css/styles.css">
 </head>
 
 <body>
-    
+
     <header>
-        
+
         <nav class="navbar navbar-expand-lg navbar-light bg-light py-3">
-        <div class="container">
-            
-            <a class="navbar-brand logo" href="../destinos.html">
-                <img src="../assets/img/logo.png" alt="logo" width="100" height="100">
-            </a>
+            <div class="container">
 
-        
-            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
-                aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
-                <span class="navbar-toggler-icon"></span>
-            </button>
+                <a class="navbar-brand logo" href="../destinos.html">
+                    <img src="../assets/img/logo.png" alt="logo" width="100" height="100">
+                </a>
 
-            <div class="collapse navbar-collapse" id="navbarNav">
-                <ul class="navbar-nav ms-auto gap-2">
-                    <li class="nav-item">
-                        <a class="nav-link" href="../index.html">INICIO</a>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link active" href="../pages/destinos.html">DESTINOS</a>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link" href="../pages/paquetes.html">PAQUETES</a>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link" href="../pages/ofertas.html">OFERTAS</a>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link" href="../pages/nosotros.html">NOSOTROS</a>
-                    </li>
-                </ul>
+
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+                    aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav ms-auto gap-2">
+                        <li class="nav-item">
+                            <a class="nav-link" href="../index.html">INICIO</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link active" href="../pages/destinos.html">DESTINOS</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="../pages/paquetes.html">PAQUETES</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="../pages/ofertas.html">OFERTAS</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="../pages/nosotros.html">NOSOTROS</a>
+                        </li>
+                    </ul>
+                </div>
             </div>
-        </div>
         </nav>
     </header>
 
-<main class="container my-5">
-    
-    <h1>NUESTROS DESTINOS</h1>
+    <main class="container my-5">
+        <h1 class="text-center mb-5">NUESTROS DESTINOS</h1>
 
-    <div class="row text-center">
-        <div class="col-md-6 mb-3">
-            <img src="../assets/img/argentina.jpg" class="img-fluid rounded" alt="Argentina">
-        </div>
-        <div class="col-md-6 mb-3">
-            <img src="../assets/img/brasil.jpg" class="img-fluid rounded" alt="Brasil">
-        </div>
-    </div>
+        <div class="destinos-grid">
 
-    <div class="row text-center mb-5">
-        <div class="col-md-6">
-            <h3>Argentina</h3>
-            <p>Explorá la magia en todos los sentidos.</p>
-            <p>Glaciares, montañas, vino y tango. Argentina te invita a vivir paisajes extremos, buena comida y cultura. Todo en un solo país.</p>
-            <button class="btn btn-success">Ver más</button>
-        </div>
-        <div class="col-md-6">
-            <h3>Brasil</h3>
-            <p>Color, ritmo y naturaleza sin límites.</p>
-            <p>Playas paradisíacas, selvas exuberantes y ciudades que nunca duermen. Brasil es alegría hecha destino, donde el sol nunca se apaga.</p>
-            <button class="btn btn-success">Ver más</button>
-        </div>
-    </div>
+            <div class="destino">
+                <img src="../assets/img/argentina.jpg" alt="Argentina" class="img-fluid rounded">
+                <div class="texto">
+                    <h3>Argentina</h3>
+                    <p>Explorá la magia en todos los sentidos. Glaciares, montañas, vino y tango. Te invita a vivir
+                        paisajes, buena comida y cultura.</p>
+                    <button class="btn btn-success">Ver más</button>
+                </div>
+            </div>
 
-    <div class="row text-center">
-        <div class="col-md-6 mb-3">
-            <img src="../assets/img/mexico.jpg" class="img-fluid rounded" alt="México">
-        </div>
-        <div class="col-md-6 mb-3">
-            <img src="../assets/img/europa.jpg" class="img-fluid rounded" alt="Europa">
-        </div>
-    </div>
+            <div class="destino">
+                <img src="../assets/img/brasil.jpg" alt="Brasil" class="img-fluid rounded">
+                <div class="texto">
+                    <h3>Brasil</h3>
+                    <p>Color, ritmo y naturaleza sin límites. Playas paradisíacas, selvas exuberantes y ciudades que
+                        nunca duermen.</p>
+                    <button class="btn btn-success">Ver más</button>
+                </div>
+            </div>
 
-    <div class="row text-center mb-5">
-        <div class="col-md-6">
-            <h3>México</h3>
-            <p>Historia, sabores y alma mexicana.</p>
-            <p>Desde las playas del Caribe hasta las ruinas mayas y pueblos. México es cultura viva y experiencias profundas.</p>
-            <button class="btn btn-success">Ver más</button>
-        </div>
-        <div class="col-md-6">
-            <h3>Europa</h3>
-            <p>Mil destinos en un solo continente.</p>
-            <p>Paseá por París, recorré Italia, o viví el sur de España. Europa te espera con historia, arte y estilo único, descubrilo.</p>
-            <button class="btn btn-success">Ver más</button>
-        </div>
-    </div>
-</main>
+            <div class="destino">
+                <img src="../assets/img/mexico.jpg" alt="México" class="img-fluid rounded">
+                <div class="texto">
+                    <h3>México</h3>
+                    <p>Historia, sabores y alma mexicana. Desde las playas del Caribe hasta las ruinas mayas y pueblos.
+                    </p>
+                    <button class="btn btn-success">Ver más</button>
+                </div>
+            </div>
 
+            <div class="destino">
+                <img src="../assets/img/europa.jpg" alt="Europa" class="img-fluid rounded">
+                <div class="texto">
+                    <h3>Europa</h3>
+                    <p>Mil destinos en un solo continente. Paseá por París, recorré Italia, o viví el sur de España.</p>
+                    <button class="btn btn-success">Ver más</button>
+                </div>
+            </div>
+
+        </div>
+    </main>
 
     <footer class="footer-grid">
 
-        <p class="titulo">CONTACTOS</p>
-        <p class="titulo">REDES</p>
+        <p class="titulos footer-titulo-contactos">CONTACTOS</p>
+        <p class="titulos footer-titulo-redes">REDES</p>
 
-        <img src="../assets/img/telefono.png" alt="telefono">
-        <img src="../assets/img/mail.jpg" alt="mail">
-        <img src="../assets/img/mapa.jpg" alt="mapa">
-        <img src="../assets/img/instagram.jpg" alt="instagram">
-        <img src="../assets/img/facebook.jpg" alt="facebook">
-        <img src="../assets/img/x.png" alt="x">
+        <div class="footer-iconos">
+            <img src="../assets/img/telefono.png" alt="telefono">
+            <img src="../assets/img/mail.jpg" alt="mail">
+            <img src="../assets/img/mapa.jpg" alt="mapa">
+            <img src="../assets/img/instagram.jpg" alt="instagram">
+            <img src="../assets/img/facebook.jpg" alt="facebook">
+            <img src="../assets/img/x.png" alt="x">
+        </div>
 
-        <p>0810-888-5151</p>
-        <p>readytrip.travel@gmail.com</p>
-        <p>CABA, Argentina</p>
-        <a href="https://www.instagram.com/haciendoviajes/?hl=es" target="_blank">Instagram</a>
-        <a href="https://www.facebook.com/HaciendoViajes.com.ar/" target="_blank">Facebook</a>
-        <a href="https://x.com/Haciendo_Viajes" target="_blank">X</a>
+        <div class="footer-textos">
+            <p>0810-888-5151</p>
+            <p>readytrip.travel@gmail.com</p>
+            <p>CABA, Argentina</p>
+            <a href="https://www.instagram.com/haciendoviajes/?hl=es" target="_blank">Instagram</a>
+            <a href="https://www.facebook.com/HaciendoViajes.com.ar/" target="_blank">Facebook</a>
+            <a href="https://x.com/Haciendo_Viajes" target="_blank">X</a>
+        </div>
 
     </footer>
+
+    <!-- Ventana emergente -->
+    <div id="popupInfo"
+        style="display:none; position:fixed; top:50%; left:50%; transform:translate(-50%,-50%); 
+        background-color:rgb(33, 177, 148); padding:20px; border-radius:10px; box-shadow:0 0 10px rgba(0,0,0,0.5); z-index:1000; max-width:400px;">
+        <div id="popupContent"></div>
+        <button id="closePopup" style="margin-top:10px;" class="btn btn-secondary">Cerrar</button>
+    </div>
+
+    <div id="popupOverlay" style="display:none; position:fixed; top:0; left:0; width:100%; height:100%; 
+        background-color:rgba(0,0,0,0.5); z-index:999;"></div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"></script>
+
+    <script>
+        const botones = document.querySelectorAll('.btn-success');
+        const popup = document.getElementById('popupInfo');
+        const overlay = document.getElementById('popupOverlay');
+        const popupContent = document.getElementById('popupContent');
+        const closeBtn = document.getElementById('closePopup');
+
+        const infoExtra = [
+            "Argentina te invita a vivir experiencias extremas y únicas: la aventura, la historia, la naturaleza y la cultura conviven en un solo territorio, listo para ser explorado por vos. Cada rincón cuenta una historia, cada paisaje es un espectáculo y cada encuentro deja recuerdos inolvidables.",
+            "Brasil es un destino que despierta todos tus sentidos: el sol que brilla todo el año, la naturaleza que asombra y la cultura que enamora. Cada momento es una invitación a vivir la pasión, la aventura y la diversión en su máxima expresión.",
+            "México es un destino que combina historia, naturaleza y cultura en cada experiencia. Cada ciudad, cada playa y cada plaza es una invitación a sentir la pasión y la alegría que laten en su alma.",
+            "Europa es un viaje que combina historia, arte, arquitectura y gastronomía en cada esquina. Desde castillos medievales hasta museos de renombre mundial, desde cafés pintorescos hasta festivales llenos de tradición, cada experiencia es única y memorable."
+        ];
+
+        botones.forEach((btn, i) => {
+            btn.addEventListener('click', () => {
+                popupContent.innerText = infoExtra[i];
+                popup.style.display = 'block';
+                overlay.style.display = 'block';
+            });
+        });
+
+        closeBtn.addEventListener('click', () => {
+            popup.style.display = 'none';
+            overlay.style.display = 'none';
+        });
+
+        overlay.addEventListener('click', () => {
+            popup.style.display = 'none';
+            overlay.style.display = 'none';
+        });
+    </script>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"></script>
+
 </body>
+
 </html>

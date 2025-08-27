@@ -1,0 +1,192 @@
+// Variables
+$color-principal: #333;
+$color-hover: #555;
+$color-boton: #007bff;
+$color-boton-hover: darken($color-boton, 10%);
+$max-ancho-imagen: 200px;
+$radio-bordes: 8px;
+
+// Mixins
+@mixin responsive($breakpoint) {
+  @if $breakpoint == mobile {
+    @media (max-width: 768px) { @content; }
+  }
+  @else if $breakpoint == desktop {
+    @media (min-width: 769px) { @content; }
+  }
+}
+
+// Resets
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+// Body
+body {
+  font-family: Arial, sans-serif;
+  color: $color-principal;
+}
+
+// Contenedores Generales
+.container {
+  width: 90%;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+// DESTINOS
+.destino {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin: 40px 0;
+
+  &.invert {
+    flex-direction: row-reverse;
+  }
+
+  .contenido {
+    flex: 1;
+    padding: 0 20px;
+
+    h2 {
+      font-size: 1.8rem;
+      margin-bottom: 10px;
+    }
+
+    p {
+      margin-bottom: 15px;
+    }
+
+    .btn-ver-mas {
+      display: inline-block;
+      background-color: $color-boton;
+      color: #fff;
+      padding: 10px 20px;
+      border-radius: $radio-bordes;
+      text-decoration: none;
+      text-align: center;
+      transition: background-color 0.3s;
+
+      &:hover {
+        background-color: $color-boton-hover;
+      }
+    }
+  }
+
+  .imagen {
+    flex: 1;
+    img {
+      width: $max-ancho-imagen;
+      height: $max-ancho-imagen;
+      object-fit: cover;
+      border-radius: $radio-bordes;
+    }
+  }
+
+  @include responsive(mobile) {
+    flex-direction: column !important;
+    text-align: center;
+
+    .contenido {
+      padding: 20px 0;
+
+      .btn-ver-mas {
+        margin-top: 15px;
+      }
+    }
+
+    .imagen img {
+      width: 100%;
+      max-width: 300px;
+      height: auto;
+    }
+  }
+}
+
+// Footer
+footer {
+  background-color: #f2f2f2;
+  padding: 40px 0;
+  text-align: center;
+
+  .footer-titulos {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    margin-bottom: 30px;
+
+    h3 {
+      font-size: 24px;
+      margin-bottom: 15px;
+    }
+  }
+
+  .footer-iconos {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    margin-bottom: 20px;
+
+    .icono {
+      margin: 0 15px;
+      img {
+        width: 50px;
+        height: 50px;
+        object-fit: contain;
+        transition: transform 0.3s;
+      }
+
+      &:hover img {
+        transform: scale(1.1);
+      }
+    }
+  }
+
+  .footer-textos {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+
+    p, a {
+      margin: 0 15px;
+      color: $color-principal;
+      text-decoration: none;
+      transition: color 0.3s;
+
+      &:hover {
+        color: $color-hover;
+      }
+    }
+  }
+
+  @include responsive(mobile) {
+    .footer-titulos, .footer-textos {
+      flex-direction: column;
+      align-items: center;
+    }
+
+    .footer-iconos {
+      justify-content: center;
+      margin-bottom: 15px;
+    }
+  }
+}
+
+// Botones Generales
+.btn {
+  display: inline-block;
+  background-color: $color-boton;
+  color: #fff;
+  padding: 10px 20px;
+  border-radius: $radio-bordes;
+  text-decoration: none;
+  text-align: center;
+  transition: background-color 0.3s;
+
+  &:hover {
+    background-color: $color-boton-hover;
+  }
+}
